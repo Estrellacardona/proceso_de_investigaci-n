@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proceso Multimedia</title>
+
+    <!-- FUENTE PROFESIONAL -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔥 BOTÓN MENÚ -->
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+<!-- 🔹 PANEL IZQUIERDO -->
+<nav class="sidebar-left">
+    <h5></h5>
+    <a href="#investigacion" class="btn btn-custom m-1 d-block">1. Investigación</a>
+    <a href="#brief" class="btn btn-custom m-1 d-block">2. Brief</a>
+    <a href="#concepto" class="btn btn-custom m-1 d-block">3. Concepto Gráfico</a>
+    <a href="#idea" class="btn btn-custom m-1 d-block">4. Idea</a>
+    <a href="#Marca Personal" class="btn btn-custom m-1 d-block">5. Marca Personal</a>
+    <a href="#sketch" class="btn btn-custom m-1 d-block">6. Sketch</a>
+    <a href="#wireframe" class="btn btn-custom m-1 d-block">7. Wireframe</a>
+    <a href="#mockup" class="btn btn-custom m-1 d-block">8. Mockup</a>
+    <a href="#prototipo" class="btn btn-custom m-1 d-block">9. Prototipo</a>
+</nav>
+
+<!-- 🔸 CONTENIDO -->
+<div class="main-content">
+
+    <header class="text-center my-4">
+        <h1></h1>
+    </header>
+
+    <section>
+
+        <!-- INVESTIGACIÓN -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <h4 id="investigacion">1. Investigación</h4>
+                <iframe src="investigacion.pdf"></iframe>
+            </div>
+        </div>
+
+        <!-- BRIEF -->
+        <div class="card">
+            <div class="card-body">
+                <h4 id="brief">2. Brief</h4>
+                <iframe src="brief.pdf"></iframe>
+            </div>
+        </div>
+
+        <!-- CONCEPTO GRÁFICO -->
+        <div class="card mt-4">
+            <div class="card-body text-center">
+                <h4 id="concepto">3. Concepto Gráfico</h4>
+                <video controls class="video-concepto">
+                    <source src="concepto.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <!-- IDEA -->
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4 id="idea">4. Idea</h4>
+                <audio controls style="width: 100%; margin-top: 15px;">
+                    <source src="idea.mp4" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+
+        <!-- MARCA PERSONAL -->
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4 id="Marca Personal">5. Marca Personal</h4>
+                <iframe src="Manual_Marca_Personal_Estrella_Cardona.pdf"></iframe>
+            </div>
+        </div>
+
+        <!-- SKETCH -->
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4 id="sketch">6. Sketch</h4>
+                <iframe src="Sketch.pdf"></iframe>
+            </div>
+        </div>
+
+        <!-- WIREFRAME -->
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4 id="wireframe">7. Wireframe</h4>
+                <iframe src="WIFRAME.jpg"></iframe>
+            </div>
+        </div>
+
+        <!-- MOCKUP -->
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4 id="mockup">8. Mockup</h4>
+                 <iframe src="mockup.pdf"></iframe>
+            </div>
+        </div>
+
+        <!-- PROTOTIPO -->
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4 id="prototipo">9. Prototipo</h4>
+                <p>Versión funcional del proyecto.</p>
+            </div>
+        </div>
+
+    </section>
+
+</div>
+
+<!-- 🔹 PANEL DERECHO -->
+<aside class="sidebar-right">
+    <div class="fases">
+        <h4>Fases</h4>
+        <p>Exploración visual</p>
+        <p>Recolección de información</p>
+        <p>Idea</p>
+        <p>Concepto gráfico</p>
+        <p>Producción</p>
+        <p>Post-producción</p>
+    </div>
+</aside>
+
+<!-- SCRIPT MENÚ -->
+<script>
+function toggleMenu() {
+    document.querySelector('.sidebar-left').classList.toggle('active');
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
